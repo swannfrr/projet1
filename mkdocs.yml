@@ -1,0 +1,10 @@
+site_name: My Docs
+
+theme:
+  name: material #ou mkdocs
+
+nav : 
+  - Accueil: index.md
+  - Analyse immeuble: immeuble.md
+  - analyse du code : code.md
+  
